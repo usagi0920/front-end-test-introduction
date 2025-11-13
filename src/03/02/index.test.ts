@@ -1,4 +1,8 @@
-import { add, sub } from ".";
+import { add, sub } from "./";
+
+test("add:1+2は3", ()=>{
+  expect(add(1, 2)).toBe(3);
+});
 
 describe("四則演算", () => {
   describe("add", () => {

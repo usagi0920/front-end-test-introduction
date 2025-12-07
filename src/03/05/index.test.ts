@@ -3,7 +3,7 @@ import { add, RangeError, sub } from ".";
 describe("四則演算", () => {
   describe("add", () => {
     test("返り値は、第一引数と第二引数の「和」である", () => {
-      expect(add(50, 50)).toBe(100);
+      expect(add(-10, 100)).toBe(100);
     });
     test("合計の上限は、'100'である", () => {
       expect(add(70, 80)).toBe(100);
@@ -13,6 +13,7 @@ describe("四則演算", () => {
       expect(() => add(-10, 10)).toThrow(message);
       expect(() => add(10, -10)).toThrow(message);
       expect(() => add(-10, 110)).toThrow(message);
+      // expect(() => add(10, 30)).toThrow(message);
     });
   });
   describe("sub", () => {

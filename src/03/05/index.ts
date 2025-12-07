@@ -15,6 +15,7 @@ export function add(a: number, b: number) {
   }
   return sum;
 }
+// add("1", 2);
 
 export function sub(a: number, b: number) {
   checkRange(a);
